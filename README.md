@@ -61,4 +61,3 @@ It highlights my efforts to:
 
 ---
 
-**Note:** All certificates are included for credential verification and professional reference. Job simulations represent virtual learning experiences and do not constitute employment or internships with the respective organizations.
